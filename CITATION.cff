@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "HGSOC Expression & Survival Explorer"
+abstract: >-
+  Exploratory Streamlit application and tested Python package for examining
+  gene expression by stage/group, mutation frequency and overall survival
+  (Kaplan-Meier, log-rank, optional Cox model) in high-grade serous ovarian
+  cancer cohorts supplied in a documented CSV schema. Ships with a clearly
+  labelled synthetic demo cohort; not a diagnostic or clinical tool.
+type: software
+authors:
+  - family-names: "Saadaldin"
+    given-names: "Moaaz M."
+    orcid: "https://orcid.org/0000-0002-0491-661X"
+version: "0.1.0"
+date-released: "2026-12-26"
+license: MIT
+keywords:
+  - bioinformatics
+  - HGSOC
+  - ovarian cancer
+  - survival analysis
+  - Kaplan-Meier
+  - gene expression
