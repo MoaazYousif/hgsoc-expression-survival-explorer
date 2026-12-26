@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Generated outputs
+outputs/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Real cohort data must never be committed by accident.
+# Keep the bundled synthetic demo, ignore other CSVs under data/.
+data/*.csv
+data/**/*.csv
+!data/demo/synthetic_expression.csv
+!data/demo/synthetic_clinical.csv
+!data/demo/synthetic_mutations.csv
