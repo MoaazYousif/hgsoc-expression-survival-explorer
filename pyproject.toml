@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hgsoc-expression-survival-explorer"
+version = "0.1.0"
+description = "Exploratory HGSOC gene expression, mutation frequency and survival explorer (Streamlit app + tested core package)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Moaaz M. Saadaldin" }]
+keywords = ["bioinformatics", "HGSOC", "ovarian cancer", "survival analysis", "Kaplan-Meier", "streamlit"]
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "streamlit>=1.30",
+    "lifelines>=0.29",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
